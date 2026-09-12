@@ -1,0 +1,15 @@
+{
+	"title": "ASCII mod",
+	"description": "Post-processing effect that renders the whole world as ASCII art. Colored and monochrome modes, character sets, styles, outlines and more. Настраиваемая ASCII-постобработка: мир из символов.",
+	"type": "effects",
+	"tags": [ "fun", "comic" ],
+	"ignore": [
+		"*.psd",
+		"*.pdn",
+		"*.xcf",
+		"*.svn*",
+		".git*",
+		"README*",
+		"LICENSE*"
+	]
+}
