@@ -1,8 +1,20 @@
 # ASCII Mod for Garry's Mod
 
-\<p align="center">   \<strong>Turn the world of Garry's Mod into ASCII art.\</strong>   \<br>   A customizable post-processing effect that transforms the entire game screen into a world made of text characters. \</p>
+<p align="center">
+  <strong>Turn the world of Garry's Mod into ASCII art.</strong>
+  <br>
+  A customizable post-processing effect that transforms the entire game screen into a world made of text characters.
+</p>
 
-\<p align="center">   \<a href="[https://steamcommunity.com/sharedfiles/filedetails/?id=3767683366](https://steamcommunity.com/sharedfiles/filedetails/?id=3767683366)">     \<strong>Steam Workshop\</strong>   \</a>   \&nbsp;•\&nbsp;   \<a href="[https://github.com/SirKachan/ASCII-mod](https://github.com/SirKachan/ASCII-mod)">     \<strong>Source Code\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3767683366">
+    <strong>Steam Workshop</strong>
+  </a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/SirKachan/ASCII-mod">
+    <strong>Source Code</strong>
+  </a>
+</p>
 
 ---
 
@@ -115,27 +127,27 @@ ASCII-mod/
 
 ### Directory Description
 
-| Path                         | Description                                                                 |
-| ---------------------------- | --------------------------------------------------------------------------- |
-| `lua/autorun/client/`        | Client-side Lua scripts responsible for loading and implementing the addon. |
-| `materials/gui/postprocess/` | Material resources used by the post-processing effect.                      |
-| `addon.json`                 | Addon metadata, including its title, description, type, and tags.           |
-| `LICENSE`                    | MIT License governing the use and distribution of the source code.          |
-| `README.md`                  | Project documentation.                                                      |
+| Path | Description |
+|---|---|
+| `lua/autorun/client/` | Client-side Lua scripts responsible for loading and implementing the addon. |
+| `materials/gui/postprocess/` | Material resources used by the post-processing effect. |
+| `addon.json` | Addon metadata, including its title, description, type, and tags. |
+| `LICENSE` | MIT License governing the use and distribution of the source code. |
+| `README.md` | Project documentation. |
 
 ## Technical Information
 
-| Property       | Information            |
-| -------------- | ---------------------- |
-| Project        | ASCII Mod              |
-| Game           | Garry's Mod            |
-| Addon Type     | Post-processing effect |
-| Implementation | Lua                    |
-| Execution      | Client-side            |
-| Resources      | Garry's Mod materials  |
-| Repository     | GitHub                 |
-| Distribution   | Steam Workshop         |
-| License        | MIT                    |
+| Property | Information |
+|---|---|
+| Project | ASCII Mod |
+| Game | Garry's Mod |
+| Addon Type | Post-processing effect |
+| Implementation | Lua |
+| Execution | Client-side |
+| Resources | Garry's Mod materials |
+| Repository | GitHub |
+| Distribution | Steam Workshop |
+| License | MIT |
 
 ### How It Works
 
@@ -169,14 +181,14 @@ See the [LICENSE](LICENSE) file for the complete license text.
 
 ## Links
 
-- **Steam Workshop:** [https://steamcommunity.com/sharedfiles/filedetails/?id=3767683366](https://steamcommunity.com/sharedfiles/filedetails/?id=3767683366)
-- **GitHub Repository:** [https://github.com/SirKachan/ASCII-mod](https://github.com/SirKachan/ASCII-mod)
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3767683366
+- **GitHub Repository:** https://github.com/SirKachan/ASCII-mod
 - **License:** [MIT License](LICENSE)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>ASCII Mod — See Garry's Mod through a different perspective.\</strong>
-&#x20; \<br>
-&#x20; \<sub>Made for Garry's Mod by Sir_Kachan.\</sub>
-\</p>
+<p align="center">
+  <strong>ASCII Mod — See Garry's Mod through a different perspective.</strong>
+  <br>
+  <sub>Made for Garry's Mod by Sir_Kachan.</sub>
+</p>
